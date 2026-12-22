@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamar 13 — Lantai yang Dihapus</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="wrap">
+  <header id="hud">
+    <div id="brand">KAMAR <span>13</span><small>lantai yang dihapus</small></div>
+    <div id="objective" aria-live="polite">Bangun. Pintu terkunci dari luar.</div>
+    <div id="hudRight">
+      <div id="timer" title="Waktu">00:00</div>
+      <button id="hintBtn" type="button">💡 Hint <b id="hintCount">0</b></button>
+      <button id="soundBtn" type="button" aria-label="Suara">🔊</button>
+      <button id="restartBtn" type="button" aria-label="Ulang">↻</button>
+    </div>
+  </header>
+
+  <section id="stage" aria-label="Kamar hotel tua nomor 13">
+    <svg id="scene" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Kamar hotel tua saat hujan deras, jam dinding berhenti pukul 02.13">
+      <defs>
+        <linearGradient id="wallG" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#4a5d43"/><stop offset=".55" stop-color="#3c4f38"/><stop offset="1" stop-color="#2c3a2a"/>
+        </linearGradient>
+        <linearGradient id="floorG" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#5a4230"/><stop offset="1" stop-color="#33241a"/>
+        </linearGradient>
+        <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#101b2c"/><stop offset=".7" stop-color="#1d2f45"/><stop offset="1" stop-color="#2a415c"/>
+        </linearGradient>
+        <linearGradient id="blanketG" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#7a3b35"/><stop offset="1" stop-color="#54261f"/>
+        </linearGradient>
+        <linearGradient id="woodG" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#6e4f33"/><stop offset="1" stop-color="#4a3320"/>
+        </linearGradient>
+        <linearGradient id="mirrorG" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#9db8b4"/><stop offset=".5" stop-color="#5f7a76"/><stop offset="1" stop-color="#87a49e"/>
+        </linearGradient>
+        <radialGradient id="lampG" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#ffd98a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="vigG" cx=".5" cy=".42" r=".85">
+          <stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/>
+        </radialGradient>
+        <pattern id="wallpaper" width="46" height="46" patternUnits="userSpaceOnUse">
+          <path d="M23 6 l7 12 -7 12 -7 -12 Z" fill="none" stroke="#ffffff" stroke-opacity=".05"/>
+          <circle cx="23" cy="40" r="1.6" fill="#ffffff" fill-opacity=".05"/>
+        </pattern>
+        <clipPath id="glassClip"><rect x="52" y="100" width="148" height="424"/></clipPath>
+      </defs>
+
+      <!-- walls & floor -->
+      <rect x="0" y="0" width="1280" height="548" fill="url(#wallG)"/>
+      <rect x="0" y="0" width="1280" height="548" fill="url(#wallpaper)"/>
+      <rect x="0" y="452" width="1280" height="96" fill="#2f402c"/>
+      <rect x="0" y="446" width="1280" height="8" fill="#22301f"/>
+      <g stroke="#ffffff" stroke-opacity=".045"><path d="M0 492h1280M0 524h1280"/></g>
+      <rect x="0" y="548" width="1280" height="172" fill="url(#floorG)"/>
+      <g stroke="#000" stroke-opacity=".35" stroke-width="2">
+        <path d="M0 584h1280M0 626h1280M0 674h1280"/>
+        <path d="M150 548 60 720M360 548 320 720M580 548 570 720M800 548 830 720M1020 548 1090 720"/>
+      </g>
+      <ellipse cx="640" cy="656" rx="330" ry="42" fill="#5d2f2a"/>
+      <ellipse cx="640" cy="656" rx="300" ry="34" fill="none" stroke="#c8a15a" stroke-opacity=".5" stroke-width="3"/>
+      <ellipse cx="640" cy="656" rx="230" ry="24" fill="none" stroke="#c8a15a" stroke-opacity=".3" stroke-width="2"/>
+      <!-- damp stains -->
+      <path d="M300 0 q26 90 8 170 q-30-70-8-170" fill="#1d2a1c" opacity=".5"/>
+      <path d="M1120 0 q18 70 4 130 q-22-55-4-130" fill="#1d2a1c" opacity=".45"/>
+      <ellipse cx="905" cy="70" rx="70" ry="26" fill="#24331f" opacity=".5"/>
+
+      <!-- balcony glass door, rain, panel outside -->
+      <g id="balcony">
+        <rect x="36" y="84" width="180" height="464" rx="6" fill="#2b1d12"/>
+        <rect x="52" y="100" width="148" height="424" fill="url(#skyG)"/>
+        <g clip-path="url(#glassClip)">
+          <path d="M52 430 L120 360 L168 408 L200 378 L200 524 L52 524 Z" fill="#0c1420"/>
+          <g fill="#ffd98a" opacity=".8">
+            <rect x="76" y="448" width="7" height="9"/><rect x="96" y="466" width="7" height="9"/>
+            <rect x="150" y="440" width="7" height="9"/><rect x="172" y="462" width="7" height="9"/>
+          </g>
+          <rect id="lightningSky" x="52" y="100" width="148" height="424" fill="#dfeaff" opacity="0"/>
+          <g id="rainLayer" stroke="#bcd6f2" stroke-width="1.6" stroke-linecap="round" opacity=".75"></g>
+          <g id="doorShadow" opacity="0">
+            <ellipse cx="126" cy="330" rx="30" ry="96" fill="#05080d"/>
+            <circle cx="126" cy="222" r="24" fill="#05080d"/>
+          </g>
+          <!-- electrical panel outside -->
+          <g id="panelOutside">
+            <rect x="146" y="252" width="50" height="86" rx="5" fill="#39424a" stroke="#151a1f" stroke-width="3"/>
+            <rect x="156" y="264" width="30" height="8" rx="2" fill="#10151a"/>
+            <circle id="panelLampOut" cx="171" cy="292" r="6" fill="#7a2d22"/>
+            <rect x="160" y="306" width="22" height="22" rx="3" fill="#222a31"/>
+            <path d="M171 338 v40" stroke="#151a1f" stroke-width="5"/>
+          </g>
+        </g>
+        <path d="M126 100v424M52 312h148" stroke="#2b1d12" stroke-width="10"/>
+        <rect x="36" y="84" width="180" height="464" rx="6" fill="none" stroke="#17100a" stroke-width="4"/>
+        <circle cx="202" cy="330" r="7" fill="#c8a15a"/>
+        <path d="M30 84 q-14 230 6 464 l26 0 q-16-230-4-464 Z" fill="#5d2f2a" opacity=".92"/>
+        <path d="M222 84 q14 230-6 464 l-24 0 q14-230 4-464 Z" fill="#4c2721" opacity=".92"/>
+        <text x="126" y="574" text-anchor="middle" class="svgLabel">BALKON</text>
+      </g>
+
+      <!-- bed -->
+      <g id="bed">
+        <rect x="240" y="352" width="34" height="216" rx="8" fill="url(#woodG)"/>
+        <rect x="246" y="368" width="22" height="120" rx="6" fill="#3c2817"/>
+        <rect x="268" y="452" width="300" height="66" rx="12" fill="#cfc4ae"/>
+        <path d="M268 478 h300 v40 q0 14-14 14 h-272 q-14 0-14-14 Z" fill="url(#blanketG)"/>
+        <path d="M268 478 q75 22 150 0 t150 0 v14 q-75 20-150 0 t-150 0 Z" fill="#8a463c"/>
+        <g stroke="#e8c98a" stroke-opacity=".35"><path d="M300 492v34M360 496v34M420 496v34M480 492v34"/></g>
+        <rect x="282" y="428" width="104" height="44" rx="16" fill="#e6dcc4"/>
+        <rect x="292" y="436" width="84" height="28" rx="12" fill="#d8cbaa"/>
+        <rect x="540" y="500" width="26" height="68" fill="url(#woodG)"/>
+        <ellipse cx="420" cy="586" rx="180" ry="16" fill="#000" opacity=".3"/>
+        <!-- remote on bed -->
+        <g id="remoteSvg">
+          <rect x="452" y="488" width="58" height="20" rx="9" fill="#1c1f24" transform="rotate(-8 481 498)"/>
+          <g fill="#59626c"><circle cx="466" cy="495" r="3"/><circle cx="480" cy="493" r="3"/><circle cx="494" cy="491" r="3"/></g>
+          <circle cx="461" cy="503" r="3" fill="#b3402f"/>
+        </g>
+      </g>
+
+      <!-- nightstand: radio + teh botol -->
+      <g id="nightstand">
+        <rect x="576" y="452" width="66" height="116" rx="6" fill="url(#woodG)"/>
+        <rect x="586" y="466" width="46" height="34" rx="4" fill="#3c2817"/>
+        <circle cx="609" cy="483" r="4" fill="#c8a15a"/>
+        <g id="radioSvg">
+          <rect x="580" y="408" width="58" height="42" rx="7" fill="#7a4a28"/>
+          <circle cx="598" cy="429" r="13" fill="#2b1d12"/><circle cx="598" cy="429" r="8" fill="none" stroke="#c8a15a" stroke-width="2"/>
+          <rect x="616" y="418" width="16" height="5" rx="2" fill="#e8c98a"/>
+          <circle cx="620" cy="436" r="4" fill="#e8c98a"/><circle cx="631" cy="436" r="4" fill="#e8c98a"/>
+          <path d="M632 408 L664 356" stroke="#9aa4ac" stroke-width="3" stroke-linecap="round"/>
+          <circle id="radioLight" cx="634" cy="414" r="3" fill="#5a2d22"/>
+        </g>
+        <g id="tehSvg">
+          <rect x="648" y="420" width="17" height="34" rx="4" fill="#8a5a1e"/>
+          <rect x="652" y="410" width="9" height="12" fill="#6e4514"/>
+          <rect x="648" y="432" width="17" height="12" fill="#e8e2d2"/>
+          <text x="656" y="441" text-anchor="middle" font-size="7" fill="#7a3b35" font-weight="bold">TEH</text>
+        </g>
+      </g>
+
+      <!-- mirror + sink -->
+      <g id="bathroom">
+        <rect x="676" y="92" width="112" height="212" rx="52" fill="#2b1d12"/>
+        <rect x="686" y="102" width="92" height="192" rx="44" fill="url(#mirrorG)"/>
+        <path d="M700 286 L762 118" stroke="#fff" stroke-opacity=".16" stroke-width="16"/>
+        <ellipse cx="732" cy="210" rx="34" ry="62" fill="#e8f2ef" opacity=".14"/>
+        <g opacity=".2" fill="#22302c">
+          <circle cx="732" cy="176" r="17"/>
+          <path d="M700 268 q6-58 32-58 t32 58 Z"/>
+        </g>
+        <path d="M690 118 l22 26 -14 8 20 24" fill="none" stroke="#e8f2ef" stroke-opacity=".4" stroke-width="2"/>
+        <text id="mirrorWritingSvg" x="732" y="196" text-anchor="middle" class="uvText" opacity="0">KIRI·KIRI</text>
+        <text id="mirrorWritingSvg2" x="732" y="226" text-anchor="middle" class="uvText" opacity="0">TENGAH·KANAN</text>
+        <path d="M716 404 v-34 q0-16 16-16 h14" fill="none" stroke="#9aa4ac" stroke-width="9" stroke-linecap="round"/>
+        <circle cx="746" cy="362" r="7" fill="#c8a15a"/>
+        <path id="waterStream" d="M746 368 q2 44-4 66" fill="none" stroke="#a8d4f0" stroke-width="5" stroke-linecap="round" opacity="0"/>
+        <path d="M656 438 h152 l-16 44 h-120 Z" fill="#d9d2c0"/>
+        <ellipse cx="732" cy="440" rx="66" ry="13" fill="#b9b09a"/>
+        <rect x="712" y="482" width="40" height="66" fill="#c4bba4"/>
+        <g id="drainSvg">
+          <ellipse cx="732" cy="616" rx="30" ry="10" fill="#1c2126"/>
+          <g stroke="#59626c" stroke-width="3"><path d="M714 612v8M726 610v11M738 610v11M750 612v8"/></g>
+          <g id="drainKeySvg" opacity="0">
+            <circle cx="758" cy="606" r="8" fill="none" stroke="#e8c98a" stroke-width="4"/>
+            <path d="M764 612 l16 10 M774 618 v8 M780 622 v7" stroke="#e8c98a" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <path id="drainSparkle" d="M758 588 l3 9 9 3 -9 3 -3 9 -3-9 -9-3 9-3 Z" fill="#ffe9a8" opacity="0"/>
+        </g>
+      </g>
+
+      <!-- pipes -->
+      <g id="pipes">
+        <g stroke-linecap="round">
+          <path d="M812 84v430" stroke="#5d6a63" stroke-width="17"/>
+          <path d="M848 84v430" stroke="#6d7a6a" stroke-width="17"/>
+          <path d="M884 84v430" stroke="#54625c" stroke-width="17"/>
+          <path d="M806 84v430M842 84v430M878 84v430" stroke="#aeb8ac" stroke-opacity=".35" stroke-width="4"/>
+        </g>
+        <g fill="#39423c"><rect x="798" y="150" width="28" height="14"/><rect x="834" y="150" width="28" height="14"/><rect x="870" y="150" width="28" height="14"/>
+        <rect x="798" y="452" width="28" height="14"/><rect x="834" y="452" width="28" height="14"/><rect x="870" y="452" width="28" height="14"/></g>
+        <g id="valve0" class="valve"><circle cx="812" cy="330" r="19" fill="none" stroke="#a83c2c" stroke-width="7"/><path d="M812 311v38M793 330h38" stroke="#a83c2c" stroke-width="6"/></g>
+        <g id="valve1" class="valve"><circle cx="848" cy="330" r="19" fill="none" stroke="#a83c2c" stroke-width="7"/><path d="M848 311v38M829 330h38" stroke="#a83c2c" stroke-width="6"/></g>
+        <g id="valve2" class="valve"><circle cx="884" cy="330" r="19" fill="none" stroke="#a83c2c" stroke-width="7"/><path d="M884 311v38M865 330h38" stroke="#a83c2c" stroke-width="6"/></g>
+        <text x="848" y="542" text-anchor="middle" class="svgLabel">PIPA</text>
+      </g>
+
+      <!-- clock stopped 02.13 -->
+      <g id="clockSvg">
+        <circle cx="962" cy="150" r="60" fill="#2b1d12"/>
+        <circle cx="962" cy="150" r="51" fill="#e9dfc6"/>
+        <g stroke="#4a3a26" stroke-width="3" stroke-linecap="round">
+          <path d="M962 106v9M1006 150h-9M962 194v-9M918 150h9"/>
+          <path d="M984 112l-4 8M984 188l-4-8M940 188l4-8M940 112l4 8" stroke-width="2"/>
+        </g>
+        <g font-size="15" font-weight="bold" fill="#4a3a26" text-anchor="middle" font-family="Georgia,serif">
+          <text x="962" y="122">12</text><text x="994" y="156">3</text><text x="962" y="190">6</text><text x="930" y="156">9</text>
+        </g>
+        <!-- 02.13 exactly: hour hand just past 2, minute hand on 13 minutes -->
+        <path d="M962 150 L993 136" stroke="#2b1d12" stroke-width="8" stroke-linecap="round"/>
+        <path d="M962 150 L1003 141" stroke="#2b1d12" stroke-width="5" stroke-linecap="round"/>
+        <path d="M962 150 L934 178" stroke="#a83c2c" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="962" cy="150" r="6" fill="#a83c2c"/>
+        <path d="M928 112 L996 188" stroke="#fff" stroke-opacity=".18" stroke-width="7"/>
+      </g>
+      <!-- torn calendar -->
+      <g id="calendarSvg" transform="rotate(-3 962 268)">
+        <rect x="926" y="228" width="72" height="84" fill="#e2d8be"/>
+        <rect x="926" y="228" width="72" height="20" fill="#a83c2c"/>
+        <text x="962" y="243" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">DESEMBER</text>
+        <text x="962" y="286" text-anchor="middle" font-size="34" fill="#4a3a26" font-weight="bold" font-family="Georgia,serif">13</text>
+        <path d="M926 312 l14-10 12 8 14-9 12 8 20-7 v10 h-72 Z" fill="#cfc2a2"/>
+      </g>
+
+      <!-- painting + hidden photo -->
+      <g id="paintingWrap">
+        <rect id="photoBehind" x="1066" y="118" width="76" height="96" fill="#e8e0ca" transform="rotate(2 1104 166)"/>
+        <g id="photoArt">
+          <rect x="1074" y="126" width="60" height="66" fill="#6d7a6a"/>
+          <circle cx="1094" cy="152" r="11" fill="#d8b98a"/><circle cx="1118" cy="152" r="11" fill="#c4a276"/>
+          <path d="M1078 192 q16-26 32 0 M1102 192 q16-26 32 0" fill="#33402f"/>
+          <text x="1104" y="208" text-anchor="middle" font-size="9" fill="#6b5a3e" font-style="italic">kamar 13, 1987</text>
+        </g>
+        <g id="paintingSvg">
+          <rect x="1036" y="92" width="136" height="148" fill="#8a6a35"/>
+          <rect x="1046" y="102" width="116" height="128" fill="#22344a"/>
+          <circle cx="1128" cy="132" r="16" fill="#e8e2d2"/>
+          <path d="M1046 230 L1090 168 L1120 204 L1142 180 L1162 230 Z" fill="#16222f"/>
+          <path d="M1046 230 q30-14 58 0 t58 0 v0 h-116Z" fill="#2c4258"/>
+          <g fill="#ffd98a"><rect x="1072" y="206" width="5" height="7"/><rect x="1108" y="214" width="5" height="7"/></g>
+        </g>
+      </g>
+
+      <!-- desk, TV, safe, drawer -->
+      <g id="desk">
+        <rect x="916" y="424" width="248" height="18" rx="4" fill="url(#woodG)"/>
+        <rect x="926" y="442" width="18" height="126" fill="#3c2817"/>
+        <rect x="1136" y="442" width="18" height="126" fill="#3c2817"/>
+        <g id="tvSvg">
+          <rect x="940" y="316" width="132" height="96" rx="9" fill="#1c1f24"/>
+          <rect id="tvScreen" x="950" y="326" width="112" height="76" rx="5" fill="#26343a"/>
+          <path d="M950 402 L1010 326 h24 L974 402Z" fill="#fff" opacity=".06"/>
+          <path d="M976 316 L944 262M1036 316 L1074 266" stroke="#9aa4ac" stroke-width="3" stroke-linecap="round"/>
+          <rect x="992" y="412" width="28" height="12" fill="#1c1f24"/>
+        </g>
+        <!-- mini safe under desk -->
+        <g id="safeSvg">
+          <rect x="952" y="462" width="96" height="96" rx="9" fill="#39424a" stroke="#151a1f" stroke-width="4"/>
+          <rect x="964" y="474" width="72" height="72" rx="6" fill="#46525c"/>
+          <circle cx="1000" cy="510" r="17" fill="none" stroke="#c8a15a" stroke-width="5"/>
+          <path d="M1000 493v34M983 510h34" stroke="#c8a15a" stroke-width="4"/>
+          <rect x="1024" y="486" width="10" height="16" rx="3" fill="#151a1f"/>
+          <circle id="safeLamp" cx="1029" cy="476" r="4" fill="#7a2d22"/>
+        </g>
+        <!-- drawer -->
+        <g id="drawerSvg">
+          <rect x="1062" y="448" width="92" height="52" rx="5" fill="#5d422a"/>
+          <rect x="1070" y="456" width="76" height="36" rx="4" fill="#4a3320"/>
+          <circle cx="1108" cy="474" r="6" fill="#c8a15a"/>
+          <circle cx="1108" cy="492" r="4" fill="#17100a"/>
+          <g id="drawerOpenSvg" opacity="0">
+            <path d="M1062 500 h92 l-12 34 h-68 Z" fill="#6e4f33"/>
+            <rect x="1084" y="506" width="48" height="14" rx="7" fill="#22262c"/>
+            <circle cx="1130" cy="513" r="8" fill="#39424a"/>
+          </g>
+        </g>
+        <text x="1000" y="584" text-anchor="middle" class="svgLabel">BRANKAS</text>
+        <text x="1108" y="584" text-anchor="middle" class="svgLabel">LACI</text>
+      </g>
+
+      <!-- wardrobe -->
+      <g id="wardrobe">
+        <rect x="1180" y="118" width="92" height="450" rx="6" fill="url(#woodG)"/>
+        <rect x="1188" y="130" width="76" height="300" fill="#241708"/>
+        <g id="wardrobeContents" opacity="0">
+          <path d="M1226 150 v18" stroke="#9aa4ac" stroke-width="4"/>
+          <path d="M1202 196 q24-30 48 0 l8 118 q-32 12-64 0 Z" fill="#d8b83a"/>
+          <path d="M1226 172 v140" stroke="#a8892a" stroke-width="4"/>
+          <rect x="1206" y="336" width="42" height="28" rx="4" fill="#e8e2d2" transform="rotate(-6 1227 350)"/>
+          <text x="1227" y="355" text-anchor="middle" font-size="15" font-weight="bold" fill="#a83c2c">13</text>
+        </g>
+        <g id="wardrobeDoorL"><rect x="1188" y="130" width="37" height="426" fill="#5d422a"/><rect x="1194" y="142" width="25" height="180" fill="#4a3320"/><circle cx="1219" cy="350" r="5" fill="#c8a15a"/></g>
+        <g id="wardrobeDoorR"><rect x="1227" y="130" width="37" height="426" fill="#543b24"/><rect x="1233" y="142" width="25" height="180" fill="#42301d"/><circle cx="1233" cy="350" r="5" fill="#c8a15a"/></g>
+        <rect x="1180" y="118" width="92" height="450" rx="6" fill="none" stroke="#241708" stroke-width="4"/>
+        <text x="1226" y="594" text-anchor="middle" class="svgLabel">LEMARI</text>
+      </g>
+
+      <!-- ceiling fan + hanging lamp -->
+      <g id="fanLamp">
+        <ellipse id="lampGlow" cx="640" cy="120" rx="330" ry="190" fill="url(#lampG)"/>
+        <path d="M640 0v44" stroke="#241708" stroke-width="7"/>
+        <g id="fanBlades">
+          <ellipse cx="540" cy="52" rx="104" ry="13" fill="#3c2c1c" opacity=".9"/>
+          <ellipse cx="740" cy="52" rx="104" ry="13" fill="#3c2c1c" opacity=".9"/>
+          <ellipse cx="640" cy="52" rx="15" ry="44" fill="#33261a" opacity=".55"/>
+        </g>
+        <circle cx="640" cy="52" r="17" fill="#241708"/>
+        <path d="M640 66v26" stroke="#241708" stroke-width="4"/>
+        <path d="M612 122 q28-34 56 0 l-7 12 h-42 Z" fill="#8a6a35"/>
+        <circle id="bulb" cx="640" cy="140" r="13" fill="#ffd98a"/>
+      </g>
+
+      <rect x="0" y="0" width="1280" height="720" fill="url(#vigG)" pointer-events="none"/>
+      <rect id="flashRect" x="0" y="0" width="1280" height="720" fill="#eaf2ff" opacity="0" pointer-events="none"/>
+    </svg>
+    <div id="grain"></div>
+    <div id="hotspots"></div>
+
+    <div id="toast" aria-live="polite"></div>
+    <div id="caption"></div>
+
+    <!-- zoom: safe -->
+    <div class="zoom" id="zoomSafe" hidden>
+      <div class="zoomCard safeCard">
+        <button class="zoomClose" data-close type="button">✕</button>
+        <h2>Brankas mini</h2>
+        <p class="zoomSub">Empat angka. Ada yang berhenti di kamar ini…</p>
+        <div id="safeDisplay">_ _ _ _</div>
+        <div id="keypad"></div>
+        <div id="safeInside" hidden>
+          <div class="bigKey">🗝️</div>
+          <p>Di dalam brankas cuma ada <b>kunci laci</b>. Sudah masuk tasmu.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- zoom: mirror -->
+    <div class="zoom" id="zoomMirror" hidden>
+      <div class="zoomCard mirrorCard">
+        <button class="zoomClose" data-close type="button">✕</button>
+        <h2>Cermin kamar mandi</h2>
+        <div id="mirrorGlass">
+          <div id="mirrorFog">Berembun. Ada bekas tulisan yang tidak terbaca…</div>
+          <div id="mirrorUV" hidden>
+            <div class="uvBig">KETUK PIPA</div>
+            <div class="uvSeq"><span>KIRI</span><span>KIRI</span><span>TENGAH</span><span>KANAN</span></div>
+            <div class="uvSmall">air mengingat jalan pulang</div>
+          </div>
+        </div>
+        <p class="zoomSub" id="mirrorHint">Butuh cahaya khusus untuk membaca embunnya.</p>
+      </div>
+    </div>
+
+    <!-- zoom: balcony panel -->
+    <div class="zoom" id="zoomPanel" hidden>
+      <div class="zoomCard panelCard">
+        <button class="zoomClose" data-close type="button">✕</button>
+        <h2>Panel listrik balkon</h2>
+        <p class="zoomSub">Hujan deras. Panel basah kuyup dan bertegangan.</p>
+        <div id="panelBox">
+          <div id="cardSlot"><span id="cardSlotText">SLOT KARTU — kosong</span></div>
+          <div id="stormMeter"><div id="stormFill"></div><span id="stormText">muatan badai…</span></div>
+          <button id="breakerBtn" type="button">⚡ SAKELAR UTAMA</button>
+          <div id="panelLamp">●</div>
+        </div>
+        <p class="zoomSub" id="panelHint">Sesuatu harus melindungimu dari hujan, dan sesuatu harus membuka slotnya.</p>
+      </div>
+    </div>
+
+    <!-- title -->
+    <div id="titleScreen">
+      <div class="titleInner">
+        <div class="hotelSign">HOTEL MELATI · EST. 1962</div>
+        <h1>KAMAR <span>13</span></h1>
+        <div class="titleSub">— lantai yang dihapus —</div>
+        <p>Kamu terbangun pukul <b>02.13</b>. Pintu terkunci dari luar, lift hotel
+        cuma berhenti di lantai yang katanya tidak pernah ada, dan hujan belum
+        berhenti sejak semalam. Keluar dari kamar ini sebelum jamnya bergerak lagi.</p>
+        <button id="startBtn" type="button">Bangun di Kamar 13</button>
+        <div class="howto">Klik benda untuk memeriksa · klik item di tas, lalu klik targetnya ·
+        gabungkan item dengan mengklik item lain · hint mengurangi bintang</div>
+      </div>
+    </div>
+
+    <!-- ending -->
+    <div id="endScreen" hidden>
+      <div id="liftDoors"><div class="liftDoor left"></div><div class="liftDoor right"></div>
+        <div id="liftLight"></div><div id="liftFloor">13</div></div>
+      <div class="endInner">
+        <h2 id="endTitle">Lift terbuka.</h2>
+        <p id="endText"></p>
+        <div id="endStars"></div>
+        <div id="endStats"></div>
+        <button id="againBtn" type="button">Main lagi</button>
+      </div>
+    </div>
+  </section>
+
+  <footer id="inventoryBar">
+    <div id="bagLabel">TAS</div>
+    <div id="inventory"></div>
+    <div id="selectedInfo">Klik benda di kamar untuk memeriksa.</div>
+  </footer>
+</main>
+<script src="src/audio.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
